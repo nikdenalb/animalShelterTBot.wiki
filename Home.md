@@ -1,1 +1,1 @@
-Welcome to the animalShelterTBot wiki!
+Это wiki нашего проекта. Информация содержится во вкладках справа. 
