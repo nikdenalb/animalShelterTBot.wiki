@@ -14,21 +14,21 @@
 
 Следующий шаг - это настройка клавиатуры. Заходим в @BotFather используем команду "/mybots", выбираем бот который хотим настроить и попадаем в меню
 
-![Текст с описанием локального изображение](https://github.com/NikDenAlb/animalShelterTBot/blob/dev/wikiP/%D0%BC%D0%B5%D0%BD%D1%8E.jpeg)
+![Текст с описанием локального изображение](https://github.com/NikDenAlb/animalShelterTBot/blob/dev/ReadmePictures/wiki/menu.jpeg)
 
 Выбираем пункт "Edit Bot" попадаем в следующее меню
 
-![Текст с описанием локального изображение](/images/меню3.jpeg)
+![Текст с описанием локального изображение](https://github.com/NikDenAlb/animalShelterTBot/blob/dev/ReadmePictures/wiki/menu3.jpeg)
 
 Выбираем пункт "Edit Commands" попадаем в следующее меню
 
-![Текст с описанием локального изображение](/images/меню4.jpeg)
+![Текст с описанием локального изображение](https://github.com/NikDenAlb/animalShelterTBot/blob/dev/ReadmePictures/wiki/menu4.jpeg)
 
 В командной строке прописываем "start-начать общение"
 
 В боте появилась кнопка "меню"
 
-![Текст с описанием локального изображение](/images/меню5.jpeg)
+![Текст с описанием локального изображение](https://github.com/NikDenAlb/animalShelterTBot/blob/dev/ReadmePictures/wiki/menu5.jpeg)
 
 Формируем файл .env в корневом каталоге:
 
@@ -42,6 +42,6 @@
 
 Добавляем файл .env в качестве окружения 
 
-![Текст с описанием локального изображение](/images/меню6.jpeg)
+![Текст с описанием локального изображение](https://github.com/NikDenAlb/animalShelterTBot/blob/dev/ReadmePictures/wiki/menu6.jpeg)
 
 Также локальные настройки можно прописать в "application.properties" добавив строчку "#spring.profiles.active=local", соответственно настроив "application-local.properties"
